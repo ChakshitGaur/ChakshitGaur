@@ -10,7 +10,8 @@ applicants. Today I focus on Python back ends with Django and REST APIs,
 working with remote clients.
 
 On my own I build projects like an Expense Tracker with 46 automated tests
-and CI, and a customer churn model with a dashboard.
+and CI, a customer churn model with a dashboard, and Answer Trail,
+a document question-answering app that cites its sources.
 
 ## How I work
 
@@ -21,6 +22,7 @@ and CI, and a customer churn model with a dashboard.
 
 ## Projects
 
+- **[Answer Trail](https://github.com/ChakshitGaur/answertrail)**: Django RAG app that answers questions about your documents with clickable citations. Hybrid search, pgvector, 426 automated tests and CI.
 - **[Expense Tracker](https://github.com/ChakshitGaur/expense-tracker)**: Django app with budgets, charts and CSV import and export. 46 automated tests on GitHub Actions CI.
 - **[Customer Churn Prediction](https://github.com/ChakshitGaur/customer-churn-prediction)**: XGBoost with SHAP explanations and a Streamlit dashboard. PR-AUC 0.671.
 - **[BookPilot](https://github.com/ChakshitGaur/BookPilot)**: Flask book recommender using collaborative filtering and cosine similarity.
