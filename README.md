@@ -22,7 +22,7 @@ a document question-answering app that cites its sources.
 
 ## Projects
 
-- **[Answer Trail](https://github.com/ChakshitGaur/answertrail)**: Django RAG app that answers questions about your documents with clickable citations. Hybrid search, pgvector, 426 automated tests and CI.
+- **[Answer Trail](https://github.com/ChakshitGaur/answertrail)**: Django RAG app that answers questions about your documents with clickable citations. Hybrid search, pgvector, 535 automated tests and CI.
 - **[Expense Tracker](https://github.com/ChakshitGaur/expense-tracker)**: Django app with budgets, charts and CSV import and export. 46 automated tests on GitHub Actions CI.
 - **[Customer Churn Prediction](https://github.com/ChakshitGaur/customer-churn-prediction)**: XGBoost with SHAP explanations and a Streamlit dashboard. PR-AUC 0.671.
 - **[BookPilot](https://github.com/ChakshitGaur/BookPilot)**: Two-stage book recommender (candidate search, then an XGBoost ranker) with a Flask web app and FastAPI service. recall@10 of 0.081 against 0.066 for item-item KNN on held-out data.
