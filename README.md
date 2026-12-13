@@ -30,7 +30,7 @@ a document question-answering app that cites its sources.
 
 ## Tools
 
-Python · SQL · Django · Django REST Framework · Selenium · Pandas · NumPy · scikit-learn · XGBoost · SHAP · Streamlit · pytest
+Python · SQL · Django · Django REST Framework · Flask · FastAPI · Selenium · Pandas · NumPy · scikit-learn · XGBoost · SHAP · Streamlit · pytest
 
 ## Connect
 
